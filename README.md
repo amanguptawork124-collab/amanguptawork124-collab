@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Aman Gupta!
 
-<!--
-**amanguptawork124-collab/amanguptawork124-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech CSE Student @ PIET | Aspiring AI Developer | Python Enthusiast**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 About Me:
+- 🎓 Currently pursuing **B.Tech in Computer Science Engineering** (Class of 2029).
+- 🚀 Deeply interested in **AI, Automation, and IoT-based Innovation**.
+- 🛠️ Currently building my skillset in **Python** and **C** for DSA and real-world applications.
+- 🎯 Goal: To secure a high-impact tech internship and eventually pursue an **MS in AI from Germany**.
+
+### 🛠️ Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+
+---
+
+### 📂 Current Focus & Projects:
+
+- Mastering **Data Structures & Algorithms** for off-campus placements.
+
+---
+
+### 📫 Connect with me:
+[LinkedIn](https://www.linkedin.com/in/aman-gupta-615209286) | [Email](mailto:amangupta.work124@gmail.com)
+
+> *"Good architecture is necessary to give programs enough structure to be able to grow large without collapsing into a puddle of confusion."* - Douglas Crockford## 
+
